@@ -43,3 +43,13 @@ The shell scripts in `scripts/` (`pipeline_v3.sh`, `queue_*.sh`) ran these steps
 Software: Python 3.11, torch 2.15, transformers 5.27, peft 0.22, sacrebleu, rouge-score, and streamlit for the app.
 
 Not in this repository: the input data, the generated outputs, the LoRA adapters and the logs. They stay on the lab server.
+## Cloud demo (browse-only)
+
+A lightweight version of the comparison app runs on Streamlit Community Cloud: **<add your app link here>**
+
+- **Scores:** BLEU-4 and ROUGE-L for all three models, zero-shot and fine-tuned, per dataset and overall.
+- **Browse:** the 2,895 ESConv test examples. Each shows the conversation, the real supporter reply, and the untrained and fine-tuned replies of Qwen2.5-3B, Gemma-3-4B and Llama-3.2-3B.
+- **No live generation:** that needs a GPU and runs only on the lab server (see [`app/README.md`](app/README.md)).
+- **Only ESConv examples are shown** (CC BY-NC 4.0, non-commercial; see [`cloud/data/NOTICE.md`](cloud/data/NOTICE.md)). MentalHealthBench, HOPE, PsyCon and HealthBench-Psych examples are left out because their terms don't allow sharing them publicly.
+
+Deploy: on [share.streamlit.io](https://share.streamlit.io), click **Create app**, pick this repo and branch `main`, set the main file path to `cloud/streamlit_app.py`, and choose Python 3.11 under Advanced settings. Dependencies are in `cloud/requirements.txt`.
