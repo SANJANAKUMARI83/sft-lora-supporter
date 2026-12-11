@@ -1,0 +1,8 @@
+.venv/
+data/
+checkpoints/
+outputs/
+logs/
+__pycache__/
+GPU_SHARE_OK
+ALLOW_GPU_SHARING
